@@ -1,4 +1,4 @@
-# Wiki del Proyecto: Red IoT WAN para la Gestión del Agua en Sabana Centro
+# Red IoT WAN para la Gestión del Agua en Sabana Centro
 
 ## Arquitectura de Red y Fundamentos de Conectividad
 
